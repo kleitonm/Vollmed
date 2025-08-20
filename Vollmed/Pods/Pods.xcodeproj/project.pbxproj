@@ -1,0 +1,638 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05ACDFAC0DF1F7370BFABFA947A33C6D /* Pods-Vollmed-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = BDF1D74E5C1F80AAE68F6AB007FD90D7 /* Pods-Vollmed-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1FD291E1635B8AF1389FE6959C0F253B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		41EC47D40D3AC3A4ED0950A2F61423E5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		7969901FA8FEB4C084DDE03A7DDBE1C1 /* VollmedUI-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 5E712137D4B929AC49526ABB3BEE9A31 /* VollmedUI-dummy.m */; };
+		9F66645D6051CBA811A0C0917DFAD360 /* VollMedTextStylesUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BD5824A38DB3E0FFDB5696C9D795630 /* VollMedTextStylesUI.swift */; };
+		AFC26CFC75DD42A72679FC98991CCCD4 /* VollmedUI-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 40D5AAE6825B8A80D87502BC53A2E8E5 /* VollmedUI-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C879B19E6B60870C38D17331803AAC26 /* Pods-Vollmed-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3A63AC531BC124A8266334F3161138DB /* Pods-Vollmed-dummy.m */; };
+		FB4DEC0F2E1C633000C8650F /* VollmedButtonStyleUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB4DEC0E2E1C633000C8650F /* VollmedButtonStyleUI.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		62DC4C104B7D38674BBBF0EF06BC0439 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BDC6AE51F0D7752532A49ECA13B39477;
+			remoteInfo = VollmedUI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0072A859363F4F98C302125F9C075D32 /* Pods_Vollmed.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Vollmed.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		05736D065D16283BB479C4D85A21F8D1 /* VollmedUI.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = VollmedUI.modulemap; sourceTree = "<group>"; };
+		075B12661F45948DAADB912BBADC1D99 /* Pods-Vollmed-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-Vollmed-frameworks.sh"; sourceTree = "<group>"; };
+		14BAF958A1963586771C3C8A5DE2E3C9 /* Pods-Vollmed-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Vollmed-Info.plist"; sourceTree = "<group>"; };
+		1CCCB9F4DCB79451F77D17B13657D982 /* VollmedUI-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "VollmedUI-Info.plist"; sourceTree = "<group>"; };
+		22D23512B63ED673DB89E6B6A1CE7705 /* Pods-Vollmed-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Vollmed-acknowledgements.plist"; sourceTree = "<group>"; };
+		2F944429FBB27A7A213A347CB9AE6370 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3A63AC531BC124A8266334F3161138DB /* Pods-Vollmed-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Vollmed-dummy.m"; sourceTree = "<group>"; };
+		40D5AAE6825B8A80D87502BC53A2E8E5 /* VollmedUI-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "VollmedUI-umbrella.h"; sourceTree = "<group>"; };
+		4F69AB7D0E26F1B469C69941FC1DB4A6 /* Pods-Vollmed-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-Vollmed-acknowledgements.markdown"; sourceTree = "<group>"; };
+		5E712137D4B929AC49526ABB3BEE9A31 /* VollmedUI-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "VollmedUI-dummy.m"; sourceTree = "<group>"; };
+		6F35C935ED97E31D0F79EA660411EFB2 /* VollmedUI.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = VollmedUI.debug.xcconfig; sourceTree = "<group>"; };
+		7D0BBC7C3AB263B67E268EBEB50B502E /* Pods-Vollmed.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Vollmed.debug.xcconfig"; sourceTree = "<group>"; };
+		9BD5824A38DB3E0FFDB5696C9D795630 /* VollMedTextStylesUI.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = VollMedTextStylesUI.swift; path = VollmedUI/Classes/Styles/VollMedTextStylesUI.swift; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A288A965DD62092238578B410B35F92C /* VollmedUI.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = VollmedUI.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A38025A581DB081FC6951589463D1EE3 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		BDF1D74E5C1F80AAE68F6AB007FD90D7 /* Pods-Vollmed-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-Vollmed-umbrella.h"; sourceTree = "<group>"; };
+		D60CD8BFCB1C810C88C38F9E519A816F /* Pods-Vollmed.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-Vollmed.modulemap"; sourceTree = "<group>"; };
+		DAEBF34D3BB18AA45E6B1BD475583595 /* Pods-Vollmed.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Vollmed.release.xcconfig"; sourceTree = "<group>"; };
+		E776D4C400695B4EBAE124202BE37D4F /* VollmedUI-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "VollmedUI-prefix.pch"; sourceTree = "<group>"; };
+		FB4DEC0E2E1C633000C8650F /* VollmedButtonStyleUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VollmedButtonStyleUI.swift; sourceTree = "<group>"; };
+		FC64EF06D1794C6FCBE24B1AA28278AE /* VollmedUI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = VollmedUI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FD1F433A96D446EE4C51ADCCAA6BA4CC /* VollmedUI.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = VollmedUI.release.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3CECF314F3AE1F494D4E13DF1423774A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FD291E1635B8AF1389FE6959C0F253B /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC42C846F6467D98582CDA2B1E2F8F72 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41EC47D40D3AC3A4ED0950A2F61423E5 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		34348F80D1E8DB7B8381C3C8300AA8B7 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				A38025A581DB081FC6951589463D1EE3 /* LICENSE */,
+				2F944429FBB27A7A213A347CB9AE6370 /* README.md */,
+				A288A965DD62092238578B410B35F92C /* VollmedUI.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		47C04BDDD2CD17B78BCD193D84D9C301 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				898D95F8128C2BCC5296A3D556EFD2ED /* VollmedUI */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		4A4E06707EBA20B6F1BA0842F03C0DA7 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				6E9305C5B1566B8D3E960E23876B2539 /* Pods-Vollmed */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		6E9305C5B1566B8D3E960E23876B2539 /* Pods-Vollmed */ = {
+			isa = PBXGroup;
+			children = (
+				D60CD8BFCB1C810C88C38F9E519A816F /* Pods-Vollmed.modulemap */,
+				4F69AB7D0E26F1B469C69941FC1DB4A6 /* Pods-Vollmed-acknowledgements.markdown */,
+				22D23512B63ED673DB89E6B6A1CE7705 /* Pods-Vollmed-acknowledgements.plist */,
+				3A63AC531BC124A8266334F3161138DB /* Pods-Vollmed-dummy.m */,
+				075B12661F45948DAADB912BBADC1D99 /* Pods-Vollmed-frameworks.sh */,
+				14BAF958A1963586771C3C8A5DE2E3C9 /* Pods-Vollmed-Info.plist */,
+				BDF1D74E5C1F80AAE68F6AB007FD90D7 /* Pods-Vollmed-umbrella.h */,
+				7D0BBC7C3AB263B67E268EBEB50B502E /* Pods-Vollmed.debug.xcconfig */,
+				DAEBF34D3BB18AA45E6B1BD475583595 /* Pods-Vollmed.release.xcconfig */,
+			);
+			name = "Pods-Vollmed";
+			path = "Target Support Files/Pods-Vollmed";
+			sourceTree = "<group>";
+		};
+		898D95F8128C2BCC5296A3D556EFD2ED /* VollmedUI */ = {
+			isa = PBXGroup;
+			children = (
+				FB4DEC0E2E1C633000C8650F /* VollmedButtonStyleUI.swift */,
+				9BD5824A38DB3E0FFDB5696C9D795630 /* VollMedTextStylesUI.swift */,
+				34348F80D1E8DB7B8381C3C8300AA8B7 /* Pod */,
+				F2A0EB56F4CF5905117649624D6A0221 /* Support Files */,
+			);
+			name = VollmedUI;
+			path = "/Users/kleitonmendes/Desktop/Swift/Design-System-Alura/VollmedUI";
+			sourceTree = "<absolute>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				47C04BDDD2CD17B78BCD193D84D9C301 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				DD4A2E5F89C9450D2C199AFAAED054A4 /* Products */,
+				4A4E06707EBA20B6F1BA0842F03C0DA7 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DD4A2E5F89C9450D2C199AFAAED054A4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0072A859363F4F98C302125F9C075D32 /* Pods_Vollmed.framework */,
+				FC64EF06D1794C6FCBE24B1AA28278AE /* VollmedUI.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		F2A0EB56F4CF5905117649624D6A0221 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				05736D065D16283BB479C4D85A21F8D1 /* VollmedUI.modulemap */,
+				5E712137D4B929AC49526ABB3BEE9A31 /* VollmedUI-dummy.m */,
+				1CCCB9F4DCB79451F77D17B13657D982 /* VollmedUI-Info.plist */,
+				E776D4C400695B4EBAE124202BE37D4F /* VollmedUI-prefix.pch */,
+				40D5AAE6825B8A80D87502BC53A2E8E5 /* VollmedUI-umbrella.h */,
+				6F35C935ED97E31D0F79EA660411EFB2 /* VollmedUI.debug.xcconfig */,
+				FD1F433A96D446EE4C51ADCCAA6BA4CC /* VollmedUI.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../../Documents/Documentos - MacBook Air de Kleiton/Estudos/Swift/SwiftUI/Vollmed/Pods/Target Support Files/VollmedUI";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		002FE5CAB6463BA9278159D69182DFD5 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				05ACDFAC0DF1F7370BFABFA947A33C6D /* Pods-Vollmed-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A5C496F53E6C958EC1867BFC59E8307 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AFC26CFC75DD42A72679FC98991CCCD4 /* VollmedUI-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		B9BCFDA1CF9C3D3A1CB8E0BDE118D5E7 /* Pods-Vollmed */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E92855F5C67ACF9614B62BD51B63E222 /* Build configuration list for PBXNativeTarget "Pods-Vollmed" */;
+			buildPhases = (
+				002FE5CAB6463BA9278159D69182DFD5 /* Headers */,
+				D77570905A834B04636F6D6A44E3E2D0 /* Sources */,
+				3CECF314F3AE1F494D4E13DF1423774A /* Frameworks */,
+				4B4E92DA6E6AEDE0B4D768B5E137BDED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5BDD931C82F669DFA85C20B7CDDA193E /* PBXTargetDependency */,
+			);
+			name = "Pods-Vollmed";
+			productName = Pods_Vollmed;
+			productReference = 0072A859363F4F98C302125F9C075D32 /* Pods_Vollmed.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		BDC6AE51F0D7752532A49ECA13B39477 /* VollmedUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 185170E704F0EEE84B463F6101457D62 /* Build configuration list for PBXNativeTarget "VollmedUI" */;
+			buildPhases = (
+				5A5C496F53E6C958EC1867BFC59E8307 /* Headers */,
+				2A596BC168DEB387B1F9A43E0FA2642B /* Sources */,
+				BC42C846F6467D98582CDA2B1E2F8F72 /* Frameworks */,
+				5B34204567D8B02FFC6227051FF9D24A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VollmedUI;
+			productName = VollmedUI;
+			productReference = FC64EF06D1794C6FCBE24B1AA28278AE /* VollmedUI.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = DD4A2E5F89C9450D2C199AFAAED054A4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B9BCFDA1CF9C3D3A1CB8E0BDE118D5E7 /* Pods-Vollmed */,
+				BDC6AE51F0D7752532A49ECA13B39477 /* VollmedUI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4B4E92DA6E6AEDE0B4D768B5E137BDED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B34204567D8B02FFC6227051FF9D24A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2A596BC168DEB387B1F9A43E0FA2642B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F66645D6051CBA811A0C0917DFAD360 /* VollMedTextStylesUI.swift in Sources */,
+				FB4DEC0F2E1C633000C8650F /* VollmedButtonStyleUI.swift in Sources */,
+				7969901FA8FEB4C084DDE03A7DDBE1C1 /* VollmedUI-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D77570905A834B04636F6D6A44E3E2D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C879B19E6B60870C38D17331803AAC26 /* Pods-Vollmed-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5BDD931C82F669DFA85C20B7CDDA193E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = VollmedUI;
+			target = BDC6AE51F0D7752532A49ECA13B39477 /* VollmedUI */;
+			targetProxy = 62DC4C104B7D38674BBBF0EF06BC0439 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		45177570A25A906674E9AB35FF5142A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6F35C935ED97E31D0F79EA660411EFB2 /* VollmedUI.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/VollmedUI/VollmedUI-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/VollmedUI/VollmedUI-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/VollmedUI/VollmedUI.modulemap";
+				PRODUCT_MODULE_NAME = VollmedUI;
+				PRODUCT_NAME = VollmedUI;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		59E4ACD5E3BD9298A613F4386210B819 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FD1F433A96D446EE4C51ADCCAA6BA4CC /* VollmedUI.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/VollmedUI/VollmedUI-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/VollmedUI/VollmedUI-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/VollmedUI/VollmedUI.modulemap";
+				PRODUCT_MODULE_NAME = VollmedUI;
+				PRODUCT_NAME = VollmedUI;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		9D99B4654A1D87A4B3672F11141B38CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7D0BBC7C3AB263B67E268EBEB50B502E /* Pods-Vollmed.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-Vollmed/Pods-Vollmed-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Vollmed/Pods-Vollmed.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B75C7D082F789BAFA704153BC3A0C556 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DAEBF34D3BB18AA45E6B1BD475583595 /* Pods-Vollmed.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-Vollmed/Pods-Vollmed-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Vollmed/Pods-Vollmed.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		B86D71A5E7AB53EB2C08DEA39FBD2050 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		BD5E84F7B72D348654A4D58B6BA51118 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		185170E704F0EEE84B463F6101457D62 /* Build configuration list for PBXNativeTarget "VollmedUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45177570A25A906674E9AB35FF5142A9 /* Debug */,
+				59E4ACD5E3BD9298A613F4386210B819 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD5E84F7B72D348654A4D58B6BA51118 /* Debug */,
+				B86D71A5E7AB53EB2C08DEA39FBD2050 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E92855F5C67ACF9614B62BD51B63E222 /* Build configuration list for PBXNativeTarget "Pods-Vollmed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D99B4654A1D87A4B3672F11141B38CB /* Debug */,
+				B75C7D082F789BAFA704153BC3A0C556 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

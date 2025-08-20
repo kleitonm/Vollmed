@@ -1,0 +1,24 @@
+{
+  "name": "VollmedUI",
+  "version": "0.1.0",
+  "summary": "Design System module used in Vollmed application",
+  "description": "Design System module used in Vollmed application. This module conains all the visual componets need to use in the application",
+  "homepage": "https://github.com/Kleiton/VollmedUI",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Kleiton": "kleiton_mendes@hotmail.com"
+  },
+  "source": {
+    "git": "https://github.com/Kleiton/VollmedUI.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "18.0"
+  },
+  "swift_versions": "5.0",
+  "source_files": "VollmedUI/Classes/**/*",
+  "swift_version": "5.0"
+}

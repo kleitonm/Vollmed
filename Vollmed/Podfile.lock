@@ -1,0 +1,16 @@
+PODS:
+  - VollmedUI (0.1.0)
+
+DEPENDENCIES:
+  - VollmedUI (from `~/Desktop/Swift/Design-System-Alura/VollmedUI`)
+
+EXTERNAL SOURCES:
+  VollmedUI:
+    :path: "~/Desktop/Swift/Design-System-Alura/VollmedUI"
+
+SPEC CHECKSUMS:
+  VollmedUI: 65ae97d204847884974b70c15815e6fad6937212
+
+PODFILE CHECKSUM: affd1fd09b9a863704f9cf6eb5ac03a9b2e15098
+
+COCOAPODS: 1.16.2
